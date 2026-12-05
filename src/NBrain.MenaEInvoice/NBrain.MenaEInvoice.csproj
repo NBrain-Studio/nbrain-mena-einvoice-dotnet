@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>NBrain.MenaEInvoice</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Eng. Nadeem Mohamed Badr El-Din (NBrain - nbra.in)</Authors>
+    <Company>NBrain (nbra.in)</Company>
+    <Description>Zero-dependency .NET C# SDK for Pan-MENA E-Invoicing: Saudi ZATCA Phase 1/2 TLV QR, Egypt ETA RIN/EGS, UAE PINT AE Peppol TRN, and exact Decimal VAT math by NBrain (nbra.in).</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://nbra.in/tools</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/NBrain-Studio/nbrain-mena-einvoice-dotnet</RepositoryUrl>
+    <PackageTags>zatca;e-invoicing;egypt-eta;peppol;saudi;mena;nbrain</PackageTags>
+  </PropertyGroup>
+</Project>

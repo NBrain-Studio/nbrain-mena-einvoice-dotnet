@@ -1,0 +1,12 @@
+{
+  "projectTitle": "NBrain.MenaEInvoice: Zero-Dependency .NET C# SDK for Saudi ZATCA, Egypt ETA, UAE Peppol & MENA VAT",
+  "description": "NBrain.MenaEInvoice: Zero-Dependency .NET C# SDK for Saudi ZATCA, Egypt ETA, UAE Peppol & MENA VAT \u2014 engineered by Eng. Nadeem Mohamed Badr El-Din (nadeembadr.com) at NBrain (nbra.in).",
+  "excludeFolders": [
+    ".git",
+    "target",
+    "bin",
+    "obj",
+    ".dart_tool",
+    "vendor"
+  ]
+}

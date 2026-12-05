@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+target/
+Cargo.lock
+bin/
+obj/
+.dart_tool/
+.packages
+pubspec.lock
+vendor/
+composer.lock
+.DS_Store
